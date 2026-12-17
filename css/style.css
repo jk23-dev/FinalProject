@@ -29,3 +29,10 @@
     z-index: 999;
 }
 .skip-link:focus-visible {top: 0; outline-color: var(--color-primary);}
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0; margin: 0;
+    gap: 0.25rem;
+}
