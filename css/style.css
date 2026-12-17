@@ -6,8 +6,8 @@
 
 /* ===== CUSTOM PROPERTIES ===== */
 :root {
-    --font-heading:"";
-    --font-body:"";
+    --font-heading:"Lora", Georgia, Sans-serif;
+    --font-body:"Roboto Condensed", Arial, Sans-serif;
     --color-background:"";
     --color-text:"";
     --color-highlight:"";
