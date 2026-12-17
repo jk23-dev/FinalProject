@@ -103,7 +103,7 @@ height: auto;
 td {padding: 3px;}
 
 /* ===== FORM ===== */
-form {display: flex; flex-direction: column; gap: 1rem; max-width: 36rem;}
+form {display: flex; flex-direction: column; gap: 1rem; max-width: 36rem; border: 3px solid var(--color-accent); padding: 2.5rem; border-radius: 9px;}
 
 input, textarea, select {font-family: inherit; font-size: 1rem; width: 100%; padding: 0.6rem 0.8rem; border: 1px solid #ccc; border-radius: 4px; background-color: #fff; color: inherit;}
 textarea {resize: vertical;}
