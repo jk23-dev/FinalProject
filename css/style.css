@@ -33,11 +33,19 @@
 .skip-link:focus-visible {top: 0; outline-color: var(--color-primary);}
 nav ul {
     display: flex;
-    flex-wrap: wrap;
+    flex-direction: row;
     list-style: none;
     padding: 0; margin: 0;
     gap: 0.25rem;
 }
+
+@media (max-width: 554px) {
+    nav ul {
+        flex-direction: column;
+        
+    }
+}
+
 nav a {
     display: block;
     padding: 0.75rem 1.25rem;
@@ -77,7 +85,13 @@ ul {padding-left: 1.5rem; list-style-type: square;}
 
 header {background-color: var(--color-detail); font-weight: 700;}
 
-
+/* ===== MEDIA CONTENT ===== */
+@media (max-width: 554px) {
+    nav ul {
+        flex-direction: column;
+        
+    }
+}
 /* ===== HERO SECTION ===== */
 .hero {background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("../images/cranberrymarsh.jpg"); background-size: cover; background-position: center; padding: 4rem 0; border-radius: 9px;}
 .hero p {text-align: center; color: var(--color-pop);}
