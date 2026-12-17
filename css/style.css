@@ -47,3 +47,9 @@ nav a:hover,
 nav a:focus-visible { background-color: var(--color-background);}
 
 nav a[aria-current="page"] {border-bottom: 3px solid var(--color-highlight);}
+
+/* ===== LINKS ===== */
+a:link {color: var(--color-secondary);}
+a:visited {color: var(--color-highlight);}
+a:hover,
+a:focus-visible {color: var(); text-decoration: underline;}
