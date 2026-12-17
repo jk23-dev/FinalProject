@@ -3,3 +3,16 @@
 *:focus{outline:none;}
 *:focus-visible{outline: 3px solid var(--color-primary); outline-offset: 2px;}
 .container {max-width: 1100px; margin: 0 auto; padding: 0 1.5rem;}
+
+/* ===== CUSTOM PROPERTIES ===== */
+:root {
+    --font-heading:"";
+    --font-body:"";
+    --color-background:"";
+    --color-text:"";
+    --color-highlight:"";
+    --color-primary:"";
+    --color-secondary:"";
+    --color-accent:"";
+
+}
