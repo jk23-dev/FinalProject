@@ -8,7 +8,7 @@
 :root {
     --font-heading:"Lora", Georgia, Sans-serif;
     --font-body:"Roboto Condensed", Arial, Sans-serif;
-    --color-background:"";
+    --color-background: #fffff5;
     --color-text:"";
     --color-highlight:"";
     --color-primary:"";
@@ -73,6 +73,9 @@ img {max-width: 100%; height: auto;}
 li {line-height: 1.8;}
 ul {padding-left: 1.5rem; list-style-type: square;}
 
+/* ===== HERO SECTION ===== */
+.hero {background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("../images/cranberrymarsh.jpg"); background-size: cover; background-position: center; padding: 4rem 0;}
+.hero p {text-align: center;}
 /* ===== TABLES ===== */
 table, th, td {border-collapse: collapse;
 border: 2px solid;
