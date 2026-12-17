@@ -112,4 +112,4 @@ button [type="submit"]:hover,
 button [type="submit"]:focus-visible {background-color: var(); color: var();}
 
 /* ===== FOOTER ===== */
-footer {background-color: var(--color-primary); text-align: left;}
+footer {background-color: var(--color-primary); color: var(--color-background); text-align: left;}
