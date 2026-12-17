@@ -12,10 +12,10 @@
     --color-text:#5f5252;
     --color-highlight:#780000;
     --color-primary:#EB0000;
-    --color-secondary:#ff3e3e;
+    --color-secondary:#a80000;
     --color-accent: #68472C;
-    --color-header: #cacac7;
-    --color-mainp: #ffffff;
+    --color-detail: #cacac7;
+    --color-pop: #ffffff;
 
 }
 
@@ -64,7 +64,7 @@ body {
     font-size: 1rem;
     line-height: 1.6;
 }
-h1 {font-size: 2.5rem; font-weight: 700; line-height: 1.2; text-align: center; color: var(--color-header);}
+h1 {font-size: 2.5rem; font-weight: 700; line-height: 1.2; text-align: center; color: var(--color-detail);}
 h2 {font-size: 1.8rem; font-weight: 600; line-height: 1.3; color: var(--color-accent);}
 h3 {font-size: 1.3rem; font-weight: 600; line-height: 1.4; color: var(--color-accent);}
 p {font-size: 1rem; margin-bottom: 1rem;}
@@ -78,21 +78,24 @@ ul {padding-left: 1.5rem; list-style-type: square;}
 
 /* ===== HERO SECTION ===== */
 .hero {background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("../images/cranberrymarsh.jpg"); background-size: cover; background-position: center; padding: 4rem 0; border-radius: 9px;}
-.hero p {text-align: center; color: var(--color-mainp);}
+.hero p {text-align: center; color: var(--color-pop);}
+
+
+header {background-color: var(--color-detail);}
 
 
 /* ===== HEADINGS ===== */
 .recipehead {background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("../images/cranberrybowl.jpg"); background-size: cover; background-position: center; padding: 4rem 0; border-radius: 9px;}
-.recipehead p {text-align: center; color: var(--color-mainp); padding: 0 1.5rem;}
+.recipehead p {text-align: center; color: var(--color-pop); padding: 0 1.5rem;}
 
 .marshhead {background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("../images/cranberryseperator.jpg"); background-size: cover; background-position: center; padding: 4rem 0; border-radius: 9px;}
-.marshhead p {text-align: center; color: var(--color-mainp); padding: 0 1.5rem;}
+.marshhead p {text-align: center; color: var(--color-pop); padding: 0 1.5rem;}
 
 .historyhead {background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("../images/cranberrytable.jpg"); background-size: cover; background-position: center; padding: 4rem 0; border-radius: 9px;}
-.historyhead p {text-align: center; color: var(--color-mainp);}
+.historyhead p {text-align: center; color: var(--color-pop);}
 
 .harvesthead {background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("../images/cranberrybasket.jpg"); background-size: cover; background-position: center; padding: 4rem 0; border-radius: 9px;}
-.harvesthead p {text-align: center; color: var(--color-mainp);}
+.harvesthead p {text-align: center; color: var(--color-pop);}
 
 /* ===== TABLES ===== */
 table, th, td {border-collapse: collapse;
@@ -111,7 +114,7 @@ input, textarea, select {font-family: inherit; font-size: 1rem; width: 100%; pad
 textarea {resize: vertical;}
 button[type="submit"] {display: inline-block; padding: 0.75rem 2rem; background-color: var(--color-primary); color: var(--color-background); border: none; border-radius: 4px; font-size: 1rem; cursor: pointer;}
 button[type="submit"]:hover,
-button[type="submit"]:focus-visible {background-color: var(); color: var(--color-text);}
+button[type="submit"]:focus-visible {background-color: var(--color-text); color: var(--color-pop);}
 
 /* ===== FOOTER ===== */
 footer {background-color: var(--color-primary); color: var(--color-background); text-align: left;}
