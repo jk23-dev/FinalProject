@@ -73,9 +73,14 @@ img {max-width: 100%; height: auto;}
 li {line-height: 1.8;}
 ul {padding-left: 1.5rem; list-style-type: square;}
 
+
 /* ===== HERO SECTION ===== */
 .hero {background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("../images/cranberrymarsh.jpg"); background-size: cover; background-position: center; padding: 4rem 0;}
 .hero p {text-align: center;}
+
+
+/* ===== HEADINGS ===== */
+.recipehead {background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("../images/cranberrybowl.jpg"); background-size: cover; background-position: center; padding: 4rem 0;}
 /* ===== TABLES ===== */
 table, th, td {border-collapse: collapse;
 border: 2px solid;
