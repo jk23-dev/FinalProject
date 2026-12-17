@@ -9,8 +9,8 @@
     --font-heading:"Lora", Georgia, Sans-serif;
     --font-body:"Roboto Condensed", Arial, Sans-serif;
     --color-background: #fffff5;
-    --color-text:#837272;
-    --color-highlight:#000000;
+    --color-text:#5f5252;
+    --color-highlight:#780000;
     --color-primary:#EB0000;
     --color-secondary:#a80000;
     --color-accent: #68472C;
@@ -84,6 +84,7 @@ li {line-height: 1.8;}
 ul {padding-left: 1.5rem; list-style-type: square;}
 
 header {background-color: var(--color-detail); font-weight: 700;}
+
 
 /* ===== MEDIA CONTENT ===== */
 @media (max-width: 554px) {
