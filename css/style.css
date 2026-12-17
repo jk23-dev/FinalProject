@@ -75,13 +75,15 @@ img {max-width: 100%; height: auto; border-radius: 9px;}
 li {line-height: 1.8;}
 ul {padding-left: 1.5rem; list-style-type: square;}
 
+header {background-color: var(--color-detail); font-weight: 700;}
+
 
 /* ===== HERO SECTION ===== */
 .hero {background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("../images/cranberrymarsh.jpg"); background-size: cover; background-position: center; padding: 4rem 0; border-radius: 9px;}
 .hero p {text-align: center; color: var(--color-pop);}
 
 
-header {background-color: var(--color-detail);}
+
 
 
 /* ===== HEADINGS ===== */
