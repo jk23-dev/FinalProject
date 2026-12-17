@@ -53,3 +53,12 @@ a:link {color: var(--color-secondary);}
 a:visited {color: var(--color-highlight);}
 a:hover,
 a:focus-visible {color: var(); text-decoration: underline;}
+
+/* ===== BASE ELEMENTS ===== */
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.6;
+}
